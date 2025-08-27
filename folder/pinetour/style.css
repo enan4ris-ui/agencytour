@@ -1,0 +1,402 @@
+* {
+  margin: 0;
+}
+.flex {
+  display: flex;
+}
+.center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.section1 {
+  background-image: url("./HeroImage.png");
+  background-size: cover;
+  width: 100%;
+  height: 773px;
+}
+.navigation {
+  display: flex;
+  justify-content: space-around;
+  width: 1440px;
+  height: 40px;
+}
+.links {
+  gap: 20px;
+  color: white;
+}
+.flex-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.circle {
+  width: 40px;
+  height: 20px;
+}
+.EN {
+  width: 40px;
+  height: 40px;
+  background-color: white;
+  border-radius: 50%;
+}
+.navigation2 {
+  width: 1440px;
+  height: 773px;
+  color: white;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+}
+.bebas {
+  font-family: "Bebas Neue", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.section2 {
+  background-image: url(/Location\ image.png);
+  width: 100%;
+  height: 500px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.image1 {
+  background-image: url(/1.png);
+  width: 270px;
+  height: 370px;
+  border-radius: 8%;
+  background-size: cover;
+}
+.image2 {
+  background-image: url(/2.png);
+  width: 270px;
+  height: 370px;
+  border-radius: 8%;
+  background-size: cover;
+}
+.image3 {
+  background-image: url(/3.png);
+  width: 270px;
+  height: 370px;
+  border-radius: 8%;
+  background-size: cover;
+}
+.image4 {
+  background-image: url(/4.png);
+  width: 270px;
+  height: 370px;
+  border-radius: 8%;
+  background-size: cover;
+}
+.placed {
+  font-size: 37px;
+  color: white;
+}
+.section3 {
+  background-image: url(/Roadmap\ image.png);
+  width: 100%;
+  height: 902px;
+  justify-content: center;
+  align-items: center;
+  background-size: cover;
+}
+.destination-header {
+  display: flex;
+  width: 1442px;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+.inter {
+  font-family: Inter;
+  font-weight: 600;
+  font-style: Semi Bold;
+  font-size: 42px;
+  line-height: 100%;
+  text-align: center;
+  vertical-align: bottom;
+}
+.dest-desc {
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 20px;
+  line-height: 100%;
+  text-align: center;
+  vertical-align: bottom;
+  text-transform: capitalize;
+  color: #18181bb2;
+}
+.destination_list {
+  width: 1200px;
+  height: 640px;
+  gap: 20px;
+  justify-content: center;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 20px;
+  margin-bottom: 150px;
+}
+.destination-card1 {
+  width: 513px;
+  height: 112px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 120px;
+  padding: 30px;
+  background: #eee9d9;
+  margin-left: 120px;
+}
+.sukh-image {
+  width: 245.341px;
+  height: 245px;
+  display: none;
+  top: 65px;
+  right: 22.5px;
+}
+.destination-card-sukhbaatar:hover {
+  border: 4px solid white;
+}
+.destination-card-sukhbaatar:hover ~ .sukh-image {
+  display: block;
+}
+
+.destination-card2 {
+  width: 513px;
+  height: 112px;
+  display: flex;
+  justify-content: space-between;
+  border-radius: 120px;
+  border: 4px solid transparent;
+  box-sizing: border-box;
+}
+.destination-card3 {
+  width: 513px;
+  height: 112px;
+  display: flex;
+  justify-content: space-between;
+  border-radius: 120px;
+  border: 4px solid transparent;
+  box-sizing: border-box;
+}
+.destination-card4 {
+  width: 513px;
+  height: 112px;
+  display: flex;
+  justify-content: space-between;
+  border-radius: 120px;
+  border: 4px solid transparent;
+  box-sizing: border-box;
+}
+.destination-card5 {
+  width: 513px;
+  height: 112px;
+  display: flex;
+  justify-content: space-between;
+  border-radius: 120px;
+  border: 4px solid transparent;
+  box-sizing: border-box;
+}
+.map-pin {
+  width: 14px;
+  height: 14px;
+}
+.loc1 {
+  right: 22px;
+}
+.loc-image {
+  position: absolute;
+  display: none;
+  width: 245px;
+  height: 245px;
+}
+.interr {
+  font-family: Inter;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 24px;
+  line-height: 100%;
+  vertical-align: bottom;
+}
+
+.destination-card-2 {
+  justify-content: space-between;
+  padding: 30px;
+  display: flex;
+  gap: 4px;
+  background: rgba(139, 184, 193, 0.8);
+}
+
+.destination-card-2:hover {
+  border: 4px solid white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-left: 120px;
+}
+.destination-card-2:hover + .loc-image {
+  display: flex;
+}
+.castle-image {
+  background-image: url(/Frame\ 177.png);
+  width: 245.341px;
+  height: 245px;
+  transform: rotate(-5deg);
+  border-radius: 1000px;
+  background-size: cover;
+  box-shadow: 0 0 8px 0 rgba(0, 0, 0, 0.16);
+}
+.destination-card-3 {
+  justify-content: space-between;
+  padding: 30px;
+  display: flex;
+  gap: 4px;
+  background: rgba(170, 216, 215, 0.8);
+}
+
+.destination-card-3:hover {
+  border: 4px solid white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-left: 120px;
+}
+.destination-card-3:hover + .loc-image {
+  display: flex;
+}
+.mountain-image {
+  background-image: url(/11111.png);
+  width: 245.341px;
+  height: 245px;
+  border-radius: 5%;
+  background-size: cover;
+}
+.destination-card-4 {
+  display: flex;
+  justify-content: space-between;
+  padding: 30px;
+  gap: 4px;
+  background: rgba(139, 192, 189, 0.8);
+}
+
+.destination-card-4:hover {
+  border: 4px solid white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-left: 120px;
+}
+.destination-card-4:hover + .loc-image {
+  display: flex;
+}
+.sea-image {
+  background-image: url(/Frame\ 178.png);
+  width: 245.341px;
+  height: 245px;
+  border-radius: 5%;
+  background-size: cover;
+}
+.destination-card-5 {
+  display: flex;
+  justify-content: space-between;
+  padding: 30px;
+  gap: 4px;
+  background: rgba(151, 204, 224, 0.8);
+}
+
+.destination-card-5:hover {
+  border: 4px solid white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-left: 120px;
+}
+.destination-card-5:hover + .loc-image {
+  display: flex;
+}
+.sea2-image {
+  background-image: url(/Frame\ 179.png);
+  width: 245.341px;
+  height: 245px;
+  border-radius: 5%;
+  background-size: cover;
+}
+.section4 {
+  background-image: url("/sect4.png");
+  width: 100%;
+  height: 1120;
+}
+.header4 {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  background-size: cover;
+}
+.font {
+  color: #000;
+  text-align: center;
+  font-family: Inter;
+  font-size: 42px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+}
+.font2 {
+  color: rgba(24, 24, 27, 0.7);
+  text-align: center;
+  font-family: Inter;
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  text-transform: capitalize;
+}
+.card-container {
+  display: inline-flex;
+  align-items: center;
+  gap: 24px;
+}
+.card1 {
+  display: flex;
+  width: 384px;
+  height: 527px;
+  padding: var(--0-px-unit-0, 0);
+  flex-direction: column;
+  align-items: flex-start;
+  border-radius: 40px;
+  background: #fafbfc;
+}
+.card1-header1 {
+  display: flex;
+  padding: var(--spacing-8, 32px) var(--24-px-unit-6, 24px)
+    var(--24-px-unit-6, 24px) var(--24-px-unit-6, 24px);
+  align-items: center;
+  gap: var(--16-px-unit-4, 16px);
+  align-self: stretch;
+}
+.header1-font {
+  color: var(--Text-TextPrimary, #121316);
+  font-family: Inter;
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+}
+.heart-icon {
+  display: flex;
+  padding: var(--spacing-8, 32px) var(--24-px-unit-6, 24px)
+    var(--24-px-unit-6, 24px) var(--24-px-unit-6, 24px);
+  align-items: center;
+  gap: var(--16-px-unit-4, 16px);
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
